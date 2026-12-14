@@ -10,3 +10,4 @@ id,make,model,year,engine,condition,desc,price,quantity
 9,Mercedes-Benz,C 220d,2019,I4,Gott skick,Komfortabel långmilare med automatlåda och premiumkänsla.,240000.0,2
 10,Porsche,911 Carrera,2015,F6 (Boxer 6),Samlarexemplar,Välskött sportbil i toppskick med komplett auktoriserad historik.,750000.0,1
 1000,Nissan,Leaf,2020,Elmotor,Gott skick,Prisvärd elbil med god räckvidd och låga ägandekostnader.,165000.0,3
+1001,Saab,9-5,2007,B235E,Lite rostig,En mycket fin bil som har fått lite rost på senare dagar. Interiören märker man tydligt att det är en saab från allt flygplaninspirerat.,20000.0,1

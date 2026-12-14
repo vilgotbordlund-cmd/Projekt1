@@ -1,3 +1,11 @@
+'''
+lagerhanterare_bil.py: En enkel lagerhanterare för bilar 
+som lagrar produktinformation i en CSV-fil.
+
+__author__  = "Vilgot Nordlund"
+__version__ = "1.0.0"
+__email__   = "vilgoterikedvin.nordlund@elev.ga.dbgy.se"
+'''
 import csv
 import subprocess
 import locale
